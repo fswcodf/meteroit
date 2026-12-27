@@ -205,10 +205,10 @@ trap 'kill "$CLOCK_PID" 2>/dev/null || true; [ -n "$SUBS_PID" ] && kill "$SUBS_P
 #############################################
 # Static panel text (unchanged across videos)
 #############################################
-printf 'LEONIDS METEOR SHOWER' > "$ASSET_DIR/title1.txt"
+printf 'THE METEOR SHOWER' > "$ASSET_DIR/title1.txt"
 printf 'S H O O T I N G   S T A R S   2 0 2 6' > "$ASSET_DIR/title2.txt"
 printf 'PEAK: NOV 17-18  |  4K SIMULATION' > "$ASSET_DIR/header.txt"
-printf 'LEONIDS 2026 LIVE' > "$ASSET_DIR/eyebrow.txt"
+printf 'METEOR LIVE' > "$ASSET_DIR/eyebrow.txt"
 printf 'Subscribe for meteor shower updates' > "$ASSET_DIR/cta.txt"
 printf 'DID YOU KNOW' > "$ASSET_DIR/fact_label.txt"
 
